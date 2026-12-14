@@ -14,6 +14,11 @@
   "git_panel": {
     "dock": "left",
   },
+  "status_bar": {
+    "show_active_file": true,
+    "active_language_button": true,
+    "cursor_position_button": true,
+  },
   "agent": {
     "default_profile": "write",
     "dock": "right",
